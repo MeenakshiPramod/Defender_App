@@ -1,6 +1,13 @@
 # Defender - Wildlife Detection & Deterrent System
 
 Defender is an advanced, full-stack AI system designed to protect farms and properties from wildlife intrusions. It uses computer vision (YOLOv8) and audio classification (Audio Spectrogram Transformer) to detect animals in real-time, alert users, and optionally trigger deterrents.
+![WhatsApp Image 2026-03-16 at 16 16 29](https://github.com/user-attachments/assets/96bcd9a2-c24d-4437-ad5a-3298cbf3056d)
+<img width="338" height="1000" alt="image" src="https://github.com/user-attachments/assets/ec71dfb4-225d-4fb0-93ef-beb24488c1df" />
+<img width="338" height="1000" alt="image" src="https://github.com/user-attachments/assets/db59e51d-e096-4029-ae7e-c633b93de2d6" />
+<img width="338" height="1000" alt="image" src="https://github.com/user-attachments/assets/f08662ae-489a-4620-9735-150d6e9d3044" />
+<img width="338" height="1000" alt="image" src="https://github.com/user-attachments/assets/2fe4198e-1017-4059-b162-4ab59ed7db5b" />
+<img width="1600" height="893" alt="image" src="https://github.com/user-attachments/assets/bf9b0779-18b2-4a2f-a1f9-2cdcd57bddac" />
+
 
 ## 🌟 Key Features
 

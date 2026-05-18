@@ -1,6 +1,6 @@
 # Defender - Wildlife Detection & Deterrent System
 
-Defender is an advanced, full-stack AI system designed to protect farms and properties from wildlife intrusions. It uses computer vision (YOLOv8) and audio classification (Audio Spectrogram Transformer) to detect animals in real-time, alert users, and optionally trigger deterrents.
+Defender is an advanced, full-stack AI system designed to protect farms and properties from wildlife intrusions. It uses computer vision (YOLOv26) and audio classification (Audio Spectrogram Transformer) to detect animals in real-time, alert users, and optionally trigger deterrents.
 ![WhatsApp Image 2026-03-16 at 16 16 29](https://github.com/user-attachments/assets/96bcd9a2-c24d-4437-ad5a-3298cbf3056d)
 <img width="338" height="1000" alt="image" src="https://github.com/user-attachments/assets/ec71dfb4-225d-4fb0-93ef-beb24488c1df" />
 <img width="338" height="1000" alt="image" src="https://github.com/user-attachments/assets/db59e51d-e096-4029-ae7e-c633b93de2d6" />
@@ -25,7 +25,7 @@ Defender is an advanced, full-stack AI system designed to protect farms and prop
 - **In-App Configuration:** Easily update backend network IP and settings without recompiling the app.
 
 ### 🧠 Core AI & Backend (Python / Flask)
-- **Real-Time Video Detection:** Streams and analyzes feed from edge devices (e.g., Raspberry Pi) using a trained YOLOv8 model to identify large wildlife like Elephants, Rhinos, Zebras, and Buffalos.
+- **Real-Time Video Detection:** Streams and analyzes feed from edge devices (e.g., Raspberry Pi) using a trained YOLOv26 model to identify large wildlife like Elephants, Rhinos, Zebras, and Buffalos.
 - **Audio Classification:** Processes audio clips using AST (Audio Spectrogram Transformer) to detect animal sounds (e.g., wolves howling, lions roaring) with precise confidence scoring.
 - **Automated Deterrents & Alerts:** Classifies threats by severity and suggests specific physical deterrents (Sirens, Strobe Lights). Automatically fires SMS text alerts via Textbelt for medium and high-severity intrusions.
 
@@ -65,7 +65,7 @@ pip install -r requirements.txt
 # Run the server (runs on port 5000)
 start.bat  # Or run: python app.py
 ```
-*Note: On the first run, the system will automatically download the YOLOv8 and AST audio classification AI models (approx. 400MB).*
+*Note: On the first run, the system will automatically download the YOLOv26 and AST audio classification AI models (approx. 400MB).*
 
 ### 2. Starting the Web Dashboard
 Provides the primary control center and analytics view.
